@@ -1,0 +1,4 @@
+edu\eci\arsw\laboratorio7\endpoints\BBEndpoint.class
+edu\eci\arsw\laboratorio7\configurator\BBConfigurator.class
+edu\eci\arsw\laboratorio7\controllers\DrawingServiceController.class
+edu\eci\arsw\laboratorio7\BBAppStarter.class
